@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog - LookStory Id</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="#" class="logo">
+            <img src="gambar/logo.jpeg" alt="logo">LookStory
+        </a>
+        <button id="btnMenu" class="btn-menu" type="button">Menu</button>
+        <nav id="menu" class="menu">
+            <a href="index.html">Beranda</a>
+            <a href="katalog.html" class="aktif">Katalog</a>
+            <a href="pesan.html">Pesan</a>
+            <a href="keranjang.html">Keranjang <span id="badge" class="badge">0</span></a>
+        </nav>
+    </header>
+    <main>
+        <div class="page-head">
+            <h1>Katalog Fashion Kekinian!</h1>
+        </div>
+        <section class="section">
+            <div class="filter">
+                <button class="chip aktif" type="button" data-kategori="Semua">Semua</button>
+                <button class="chip" type="button" data-kategori="Baju">Baju</button>
+                <button class="chip" type="button" data-kategori="Celana">Celana</button>
+                <button class="chip" type="button" data-kategori="Sepatu">Sepatu</button>
+                <button class="chip" type="button" data-kategori="Jam">Jam</button>
+            </div>
+            <p id="info" class="info"></p>
+            <div class="grid">
+                <!-- Produk Baju Boxy Cowok -->
+                <article class="kartu" data-kategori="Baju">
+                    <img src="gambar/baju1.png" alt="" class="foto">
+                    <h3>Baju Boxy T-Strith</h3>
+                    <p style="font-weight: 500;">Tampil keren setiap hari dengan Boxy Fit premium dan nyaman. 🔥</p>
+                    <p class="harga">Rp 115.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Baju Boxy T-Strith" data-harga="115000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Baju Boxy T-Strith!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Baju">
+                    <img src="gambar/baju2.jpeg" alt="" class="foto">
+                    <h3>Baju Boxy Fit Washed</h3>
+                    <p style="font-weight: 500;">Tampil lebih stylish dengan Boxy Fit washed black bergaya vintage! 🔥</p>
+                    <p class="harga">Rp 125.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Baju Boxy Fit Washed" data-harga="125000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Baju Boxy Fit Washed!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Baju">
+                    <img src="gambar/baju3.jpeg" alt="" class="foto">
+                    <h3>Baju Boxy Fit Cream</h3>
+                    <p style="font-weight: 500;">Boxy Fit Cream, pilihan simpel untuk gaya kekinian!🔥</p>
+                    <p class="harga">Rp 110.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Baju Boxy Fit Cream" data-harga="110000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Baju Boxy Fit Cream!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Baju">
+                    <img src="gambar/baju4.jpeg" alt="" class="foto">
+                    <h3>Baju Boxy Fit Black</h3>
+                    <p style="font-weight: 500;">Upgrate penampilanmu dengan boxy FIt Black, keren setiap hari🔥</p>
+                    <p class="harga">Rp 130.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Baju Boxy Fit Black" data-harga="130000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Baju Boxy Fit Black!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Baju">
+                    <img src="gambar/baju5.jpeg" alt="" class="foto">
+                    <h3>Baju Boxy Fit Charcoal</h3>
+                    <p style="font-weight: 500;">Boxy Fit Charcoal, simpel, keren, nyaman, cocok untuk gaya sehari-hari!🔥</p>
+                    <p class="harga">Rp 128.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Boxy Fit Charcoal" data-harga="128000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Baju Boxy Fit Charcoal!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Baju">
+                    <img src="gambar/baju6.jpeg" alt="" class="foto">
+                    <h3>Baju Boxy Fit White</h3>
+                    <p style="font-weight: 500;">Boxy Fit White, cleanlook, keren maksimal. Yuk cheackout sekarang! 🔥</p>
+                    <p class="harga">Rp 120.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Boxy Fit White" data-harga="120000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Baju Boxy Fit White!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Baju">
+                    <img src="gambar/baju7.jpeg" alt="" class="foto">
+                    <h3>Baju Boxy Fit Dreamer</h3>
+                    <p style="font-weight: 500;">Boxy Fit Dreamer! Tampil beda, makin stylish. jangan sampai kehabisan!</p>
+                    <p class="harga">Rp 135.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Boxy Fit Dreamer" data-harga="135000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Baju Boxy Fit Dreamer!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Baju">
+                    <img src="gambar/baju8.jpeg" alt="" class="foto">
+                    <h3>Baju Boxy Fit Khaki</h3>
+                    <p style="font-weight: 500;">Boxy Fit Khaki, simpel, elegant, dan cocok untuk outfit harian! 🔥</p>
+                    <p class="harga">Rp 140.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Boxy Fit Khaki" data-harga="140000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Baju Boxy Fit Khaki!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <!-- Produk Celana Baggy Cowok -->
+                <article class="kartu" data-kategori="Celana">
+                    <img src="gambar/celana1.jpeg" alt="" class="foto">
+                    <h3>Baggy Cargo Pants</h3>
+                    <p style="font-weight: 500;">Baggy Cargo Pants, gaya skena yang keren dan kekinian!</p>
+                    <p class="harga">Rp 176.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Baggy Cargo Pants" data-harga="176000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Baggy Cargo Pants!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Celana">
+                    <img src="gambar/celana2.jpeg" alt="" class="foto">
+                    <h3>Baggy Denim Motif</h3>
+                    <p style="font-weight: 500;">Baggy Denim Motif, tampil beda dengan gaya streetwear!</p>
+                    <p class="harga">Rp 166.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Baggy Denim Motif" data-harga="166000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Baggy Denim Motif!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Celana">
+                    <img src="gambar/celana3.jpeg" alt="" class="foto">
+                    <h3>Baggy Motif Abstract</h3>
+                    <p style="font-weight: 500;">Baggy Motif Abstract, desain unik bikin makin stylish!</p>
+                    <p class="harga">Rp 179.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Baggy Motif Abstract" data-harga="179000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Baggy Motif Abstract!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Celana">
+                    <img src="gambar/celana4.jpeg" alt="" class="foto">
+                    <h3>Baggy Star Denim</h3>
+                    <p style="font-weight: 500;">Baggy Star Denim, motif bintang jeren bikin outfit skena makin stangout!</p>
+                    <p class="harga">Rp 196.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Baggy Star Denim" data-harga="196000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Baggy Star Denim!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Celana">
+                    <img src="gambar/celana5.jpeg" alt="" class="foto">
+                    <h3>Baggy Star Line</h3>
+                    <p style="font-weight: 500;">Baggy Star Line, aksen garis sporty bikin gaya streetwear makin kece!</p>
+                    <p class="harga">Rp 188.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Baggy Star Line" data-harga="188000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Baggy Star Line!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Celana">
+                    <img src="gambar/celana6.jpeg" alt="" class="foto">
+                    <h3>Baggy Cargo Denim</h3>
+                    <p style="font-weight: 500;">Baggy Cargo Denim, motif flame unik bikin penampilan makin berani!</p>
+                    <p class="harga">Rp 184.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Baggy Cargo Denim" data-harga="184000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Baggy Cargo Denim!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Celana">
+                    <img src="gambar/celana7.jpeg" alt="" class="foto">
+                    <h3>Baggy Tribal Denim</h3>
+                    <p style="font-weight: 500;">Baggy Tribal Denim, motif tribal keren bikin outfit skena makin standout</p>
+                    <p class="harga">Rp 171.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Baggy Tribal Denim" data-harga="171000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Baggy Tribal Denim!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Celana">
+                    <img src="gambar/celana8.jpeg" alt="" class="foto">
+                    <h3>Baggy Abstract flame</h3>
+                    <p style="font-weight: 500;">Baggy Abstract flame, motif api keren, stylish, nyaman, dan kekinian!</p>
+                    <p class="harga">Rp 176.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Baggy Abstract flame" data-harga="176000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Baggy Abstract flame!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Sepatu">
+                    <img src="gambar/Sepatu1.jpeg" alt="" class="foto">
+                    <h3>Nike Air Force 1</h3>
+                    <p style="font-weight: 500;">Nike Air Force 1, Tampil keren, nyaman di pakai setiap hari!</p>
+                    <p class="harga">Rp 1.280.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Sepatu Nike Air Force 1" data-harga="1280000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Nike Air Force 1!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Sepatu">
+                    <img src="gambar/Sepatu2.jpeg" alt="" class="foto">
+                    <h3>Adidas Samba</h3>
+                    <p style="font-weight: 500;">Adidas Samba, gaya klasik bikin penampilan makin keren setiap hari!🔥</p>
+                    <p class="harga">Rp 580.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Sepatu Adidas Samba" data-harga="580000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Adidas Samba!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Sepatu">
+                    <img src="gambar/Sepatu3.jpeg" alt="" class="foto">
+                    <h3>New Balance 550</h3>
+                    <p style="font-weight: 500;">New Balance 550, nyaman, stylish, temani kerenmu setiap hari!🔥</p>
+                    <p class="harga">Rp 880.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Sepatu New Balance 550" data-harga="880000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan New Balance 550!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Sepatu">
+                    <img src="gambar/Sepatu4.jpeg" alt="" class="foto">
+                    <h3>Vans Old</h3>
+                    <p style="font-weight: 500;">Vans Old, desain ikonik bikin gaya makin keren dan percaya diri!</p>
+                    <p class="harga">Rp 460.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Sepatu Vans Old" data-harga="460000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Vans Old!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Sepatu">
+                    <img src="gambar/Sepatu5.jpeg" alt="" class="foto">
+                    <h3>Converse Taylor</h3>
+                    <p style="font-weight: 500;">Converse Taylor, sepatu ikonik bikin gayamu makin keren!</p>
+                    <p class="harga">Rp 980.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Sepatu Converse Taylor" data-harga="980000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Converse Chuck Taylor!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Sepatu">
+                    <img src="gambar/Sepatu6.jpeg" alt="" class="foto">
+                    <h3>Reebok Classic</h3>
+                    <p style="font-weight: 500;">Reebok Classic, tampil sporty dan nyaman untuk aktivitas sehari-hari!</p>
+                    <p class="harga">Rp 1.550.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Sepatu Reebok Classic" data-harga="1550000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Reebok Classic!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+                
+                <article class="kartu" data-kategori="Jam">
+                    <img src="gambar/jam1.jpeg" alt="" class="foto">
+                    <h3>Rolex Submariner</h3>
+                    <p style="font-weight: 500;">Rolex Submariner, tampil gagah siap menemani setiap petualangan!</p>
+                    <p class="harga">Rp 181.000.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Jam Rolex Submariner" data-harga="181000000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Rolex Submariner!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+                
+                <article class="kartu" data-kategori="Jam">
+                    <img src="gambar/jam2.jpeg" alt="" class="foto">
+                    <h3>Rolex Datejust</h3>
+                    <p style="font-weight: 500;">Rolex Datejust, hadir dengan kemewahan klasik untuk gaya pria berkelas!</p>
+                    <p class="harga">Rp 249.000.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Jam Rolex Datejust" data-harga="249000000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Rolex Datejust!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Jam">
+                    <img src="gambar/jam3.jpeg" alt="" class="foto">
+                    <h3>Rolex Daytona</h3>
+                    <p style="font-weight: 500;">Rolex Daytona, performa sporty dan kemewahan dalam satu tampilan!</p>
+                    <p class="harga">Rp 846.000.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Jam Rolex Daytona" data-harga="846000000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Rolex Daytona!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Jam">
+                    <img src="gambar/jam4.jpeg" alt="" class="foto">
+                    <h3>GMT-Master II</h3>
+                    <p style="font-weight: 500;">GMT-Master II, tampil ikonik dengan gaya mewah dan berkarakter!</p>
+                    <p class="harga">Rp 216.000.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Jam GMT-Master II" data-harga="216000000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan GMT-Master II!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Jam">
+                    <img src="gambar/jam5.jpeg" alt="" class="foto">
+                    <h3>Rolex Day-Date</h3>
+                    <p style="font-weight: 500;">Rolex Day-Date, tampil mewah melalui balutan emas dan desin elegant!</p>
+                    <p class="harga">Rp 1.060.000.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Jam Rolex Day-Date" data-harga="1060000000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Rolex Day-Date!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+
+                <article class="kartu" data-kategori="Jam">
+                    <img src="gambar/jam6.jpeg" alt="" class="foto">
+                    <h3>Rolex Exploler II</h3>
+                    <p style="font-weight: 500;">Rolex Exploler II, temani harimu dengan ketangguhan dan gaya!</p>
+                    <p class="harga">Rp 120.000.000</p>
+                    <button class="btn btn-tambah" type="button" data-nama="Jam Rolex Exploler II" data-harga="120000000">
+                        Keranjang
+                    </button>
+                    <button class="btn btn-tambah" type="button" >
+                       <a href="https://wa.me/6285896678641?text= Halo LookStory-Id saya ingin pesan Rolex Exploler II!" class="pesan">Pesan</a>
+                    </button>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        &copy; <span id="tahun">2026</span> LookStory Metro.
+        Website sampel latihan PKL, bukan website resmi.
+    </footer>
+    <script src="js/umum.js"></script>
+    <script src="js/katalog.js"></script>
+</body>
+
+</html>

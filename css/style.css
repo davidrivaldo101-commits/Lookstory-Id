@@ -1,0 +1,401 @@
+/* ===== style.css: Veallshop Mini ===== */
+:root {
+    --pink: #3908cab2;
+    --brown: #070200;
+    --bg: #6932e1;
+    --white: #ffffff;
+    --line: #f6f5f9c5;
+    --err: #931eb3e8;
+    --ok: #ecf5f0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--brown);
+    background: var(--bg);
+    line-height: 1.6;
+}
+
+/* Header */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: .8rem 1.5rem;
+    background: var(--line);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo img {
+    width: auto;
+    height: 48px;
+    border-radius: 30px;
+    display: block;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-style: italic;
+    color: var(--brown);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu {
+    display: flex;
+    gap: 1.2rem;
+}
+
+.menu a {
+    color: var(--brown);
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: var(--pink);
+}
+
+.btn-menu {
+    display: none;
+    font: inherit;
+    padding: .3rem .9rem;
+    border: 1.5px solid var(--pink);
+    border-radius: 999px;
+    background: var(--white);
+    color: var(--pink);
+    cursor: pointer;
+}
+
+.badge {
+    display: inline-block;
+    min-width: 1.4rem;
+    text-align: center;
+    padding: 0 .4rem;
+    border-radius: 999px;
+    background: var(--pink);
+    color: var(--white);
+    font-size: .8rem;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 3.5rem 1rem;
+    background: linear-gradient(180deg, #891ea7b7, var(--bg));
+}
+
+.hero h1 {
+    margin: 0 0 .4rem;
+    font-size: 2.2rem;
+}
+
+.sapa-form {
+    display: flex;
+    justify-content: center;
+    gap: .5rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+.sapa-form input {
+    padding: .6rem .9rem;
+    font: inherit;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    min-width: 14rem;
+}
+
+/* Umum */
+.section {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 2rem 1.2rem;
+}
+
+.section h2 {
+    margin-top: 0;
+}
+
+.btn {
+    font: inherit;
+    font-size: .9rem;
+    cursor: pointer;
+    padding: .45rem 1.1rem;
+    border-radius: 999px;
+    border: 1.5px solid var(--pink);
+    background: var(--pink);
+    color: var(--white);
+}
+
+.btn:hover {
+    background: var(--white);
+    color: var(--pink);
+}
+
+.btn-danger {
+    background: var(--white);
+    border-color: var(--err);
+    color: var(--brown);
+}
+
+.btn-danger:hover {
+    background: var(--err);
+    color: var(--white);
+}
+
+/* Filter */
+.filter {
+    display: flex;
+    gap: .5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.2rem;
+}
+
+.chip {
+    font: inherit;
+    font-size: .9rem;
+    cursor: pointer;
+    padding: .3rem .9rem;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--white);
+    color: var(--brown);
+}
+
+.chip.aktif {
+    background: var(--err);
+    color: var(--white);
+    border-color: var(--line);
+}
+
+/* Katalog */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+    gap: 1rem;
+}
+
+.kartu {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: .9rem;
+}
+
+.kartu.sembunyi {
+    display: none;
+}
+
+.kartu h3 {
+    margin: .6rem 0 .1rem;
+    font-size: 1rem;
+}
+
+.harga {
+    margin: 0 0 .7rem;
+    color: var(--pink);
+    font-weight: 700;
+}
+
+.foto {
+    height: 7rem;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    font-weight: 700;
+    letter-spacing: .05em;
+    background: linear-gradient(135deg, #e86a9a, #f4a6c2);
+}
+
+.kartu[data-kategori="Celana"] .foto {
+    background: linear-gradient(135deg, #8a5a44, #c08a6c);
+}
+
+.kartu[data-kategori="Bunga Meja"] .foto {
+    background: linear-gradient(135deg, #9a7bd0, #cbb6ee);
+}
+
+.kartu[data-kategori="Hand Bouquet"] .foto {
+    background: linear-gradient(135deg, #f0a34a, #f7cf8f);
+}
+
+/* Keranjang */
+.daftar {
+    list-style: none;
+    background: var(--white);
+    border: 1px solid var(--line);
+
+    border-radius: 12px;
+    padding: 1rem 1rem 1rem 2rem;
+}
+
+.total {
+    font-weight: 700;
+}
+
+/* Form */
+.form-card {
+    max-width: 62rem;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 1.4rem;
+}
+
+.form-card label {
+    display: block;
+    margin: .8rem 0 .25rem;
+    font-weight: 700;
+    font-size: .9rem;
+}
+
+.form-card input,
+.form-card textarea {
+    width: 100%;
+    padding: .6rem .8rem;
+    font: inherit;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+
+.form-card input:focus,
+.form-card textarea:focus {
+    outline: 2px solid var(--pink);
+    outline-offset: 2px;
+}
+
+.field-error {
+    color: var(--err);
+    font-size: .85rem;
+    margin: .25rem 0 0;
+    min-height: 1.1rem;
+}
+
+.pesan{
+    text-decoration: none;
+    color: var(--white);
+}
+
+.pesan:hover {
+    color: var(--pink);
+}
+
+.btn-submit {
+    margin-top: 1rem;
+    width: 100%;
+}
+
+.alert {
+    margin: .8rem 0 0;
+}
+
+.alert.ok {
+    color: var(--ok);
+    background: #e7f6ee;
+    padding: .6rem .8rem;
+    border-radius: 8px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 1.2rem;
+    background: var(--err);
+    color: var(--white);
+    font-size: .85rem;
+}
+
+/* HP / layar kecil */
+@media (max-width: 700px) {
+    .btn-menu {
+        display: inline-block;
+    }
+
+    .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: .6rem;
+        padding-top: .8rem;
+    }
+
+    .menu.buka {
+        display: flex;
+    }
+}
+
+/* ===== tambahan multi-halaman ===== */
+.menu a.aktif {
+    color: var(--pink);
+    font-weight: 700;
+}
+
+.page-head {
+    padding: 2.2rem 1rem 1rem;
+    text-align: center;
+    background: linear-gradient(180deg, #df082894, var(--bg));
+}
+
+.page-head h1 {
+    margin: 0;
+}
+
+.info {
+    min-height: 1.4rem;
+    color: var(--ok);
+    font-weight: 700;
+}
+
+.daftar li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: .6rem;
+    padding: .3rem 0;
+}
+
+.btn-sm {
+    font: inherit;
+    font-size: .8rem;
+    cursor: pointer;
+    padding: .15rem .7rem;
+    border-radius: 999px;
+    border: 1.5px solid var(--err);
+    background: var(--white);
+    color: var(--err);
+
+}
+
+.btn-sm:hover {
+    background: var(--err);
+    color: var(--white);
+}
+
+.aksi-bawah {
+    display: flex;
+    gap: .6rem;
+    flex-wrap: wrap;
+    margin-top: .8rem;
+}
+
+.btn-link {
+    display: inline-block;
+    text-decoration: none;
+}

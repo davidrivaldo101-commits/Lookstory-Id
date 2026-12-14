@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keranjang - LookStory Id</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="#" class="logo">
+            <img src="gambar/logo.jpeg" alt="logo">LookStory
+        </a>
+        <button id="btnMenu" class="btn-menu" type="button">Menu</button>
+        <nav id="menu" class="menu">
+            <a href="index.html">Beranda</a>
+            <a href="katalog.html">Katalog</a>
+            <a href="pesan.html">Pesan</a>
+            <a href="keranjang.html" class="aktif">Keranjang <span id="badge" class="badge">0</span></a>
+        </nav>
+    </header>
+    <main>
+        <div class="page-head">
+            <h1>Keranjang</h1>
+        </div>
+        <section class="section">
+            <ul id="daftarKeranjang" class="daftar"></ul>
+            <p id="total" class="total">Total: Rp 0</p>
+            <div class="aksi-bawah">
+                <button id="btnKosong" class="btn btn-danger" type="button">Kosongkan Keranjang</button>
+                <a class="btn btn-link" href="katalog.html">Tambah Barang</a>
+                <a class="btn btn-link" href="pesan.html">Lanjut ke Pesan</a>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        &copy; <span id="tahun">2026</span> LookStory Id.
+        Website sampel latihan PKL, bukan website resmi.
+    </footer>
+    <script src="js/umum.js"></script>
+    <script src="js/keranjang.js"></script>
+</body>
+
+</html>

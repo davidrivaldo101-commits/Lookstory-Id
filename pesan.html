@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesan - LookStory Id</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="#" class="logo">
+            <img src="gambar/logo.jpeg" alt="logo">LookStory
+        </a>
+        <button id="btnMenu" class="btn-menu" type="button">Menu</button>
+        <nav class="menu" id="menu">
+            <a href="index.html">Beranda</a>
+            <a href="katalog.html">Katalog</a>
+            <a href="pesan.html" class="aktif">pesan</a>
+            <a href="keranjang.html">Keranjang <span id="badge" class="badge">0</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-head">
+            <h1>Kirim Pesan</h1>
+        </div>
+        <section class="section">
+            <form id="formPesan" class="form-card" novalidate>
+                <label for="fNama">Nama</label>
+                <input type="text" id="fNama" placeholder="Nama Lengkap">
+                <p class="field-error" id="eNama"></p>
+
+                <label for="fHp">Nomor HP</label>
+                <input type="text" id="fHp" placeholder="Contoh: 0987654321">
+                <p class="field-error" id="eHp"></p>
+
+                <label for="fPesan">Pesan</label>
+                <textarea id="fPesan" rows="3" placeholder="Tulis pesananmu (Minimal 10 Karakter)"></textarea>
+                <p class="field-error" id="ePesan"></p>
+
+                <button class="btn btn-submit" type="submit">Kirim</button>
+                <p class="alert" id="hasil"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        &copy; <span id="tahun">2026</span> LookStory Id.
+        Website sampel latihan PKL, bukan website resmi.
+    </footer>
+
+    <script src="js/umum.js"></script>
+    <script src="js/pesan.js"></script>
+</body>
+
+</html>
